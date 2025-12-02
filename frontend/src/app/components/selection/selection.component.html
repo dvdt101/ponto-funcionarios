@@ -1,0 +1,23 @@
+    <div class="min-h-screen flex items-center justify-center bg-gray-50 py-12 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-md w-full space-y-8">
+        <div>
+          <h2 class="mt-6 text-center text-3xl font-extrabold text-gray-900">
+            Bem-vindo, {{ userName }}
+          </h2>
+          <p class="mt-2 text-center text-sm text-gray-600">
+            Onde você gostaria de ir?
+          </p>
+        </div>
+        <div class="space-y-4">
+          <button (click)="navigateTo('/dashboard')" class="group relative w-full flex justify-center py-2 px-4 border border-transparent text-sm font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+            Painel do Funcionário
+          </button>
+          <button (click)="navigateTo('/admin')" class="group relative w-full flex justify-center py-2 px-4 border border-transparent text-sm font-medium rounded-md text-white bg-green-600 hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-500">
+            Painel do Administrador
+          </button>
+          <button (click)="logout()" class="group relative w-full flex justify-center py-2 px-4 border border-gray-300 text-sm font-medium rounded-md text-gray-700 bg-white hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+            Sair
+          </button>
+        </div>
+      </div>
+    </div>
